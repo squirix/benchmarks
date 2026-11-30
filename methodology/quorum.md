@@ -36,10 +36,10 @@ Run these commands from the repository root.
 
 ~~~powershell
 dotnet build quorum/CacheQuorum.csproj --configuration Release
-$package = "single-node/squirix.server.tool.0.2.0-preview.1.nupkg"
-$url = "https://api.nuget.org/v3-flatcontainer/squirix.server.tool/0.2.0-preview.1/squirix.server.tool.0.2.0-preview.1.nupkg"
+$package = "single-node/squirix.server.tool.0.2.0.nupkg"
+$url = "https://api.nuget.org/v3-flatcontainer/squirix.server.tool/0.2.0/squirix.server.tool.0.2.0.nupkg"
 Invoke-WebRequest -Uri $url -OutFile $package
-$expected = '18134970897cd20ca3b5c078c455fcbec83e8c92c1b2dc8af1d1ce08d5852586'
+$expected = '6847590fd613521fe3425a2bbd01ace84d5c9590ebb176a30de6d54946d787b1'
 if ((Get-FileHash -LiteralPath $package -Algorithm SHA256).Hash -ine $expected) { throw 'Unexpected Squirix package checksum' }
 python -m zipfile -e $package single-node/server-package
 dotnet quorum/bin/Release/net10.0/CacheQuorum.dll prepare quorum/.local

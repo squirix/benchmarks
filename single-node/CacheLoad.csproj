@@ -6,6 +6,6 @@
     <ServerGarbageCollection>true</ServerGarbageCollection>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Squirix" Version="0.2.0-preview.1" />
+    <PackageReference Include="Squirix" Version="0.2.0" />
   </ItemGroup>
 </Project>

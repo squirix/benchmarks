@@ -35,10 +35,10 @@ From the repository root, build the generator and fetch the published Squirix se
 ~~~powershell
 Set-Location single-node
 dotnet build CacheLoad.csproj --configuration Release
-$package = "squirix.server.tool.0.2.0-preview.1.nupkg"
-$url = "https://api.nuget.org/v3-flatcontainer/squirix.server.tool/0.2.0-preview.1/$package"
+$package = "squirix.server.tool.0.2.0.nupkg"
+$url = "https://api.nuget.org/v3-flatcontainer/squirix.server.tool/0.2.0/$package"
 Invoke-WebRequest -Uri $url -OutFile $package
-$expected = '18134970897cd20ca3b5c078c455fcbec83e8c92c1b2dc8af1d1ce08d5852586'
+$expected = '6847590fd613521fe3425a2bbd01ace84d5c9590ebb176a30de6d54946d787b1'
 if ((Get-FileHash -LiteralPath $package -Algorithm SHA256).Hash -ine $expected) { throw 'Unexpected Squirix package checksum' }
 python -m zipfile -e $package server-package
 dotnet bin/Release/net10.0/CacheLoad.dll certificates certs

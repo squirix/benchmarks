@@ -71,7 +71,7 @@ function Start-Node($system, $node, $name, $network, $volume) {
             '--env', 'SQUIRIX_CLUSTER_MTLS_CERT_PFX_PASSWORD=benchmark-cert',
             '--env', 'SQUIRIX_CLUSTER_MTLS_INTERNAL_PORT=5100',
             '--env', 'Logging__LogLevel__Default=Warning',
-            $aspnet, 'dotnet', '/server/Squirix.Server.Host.dll', 'run', '--settings', '/cluster.json',
+            $aspnet, 'dotnet', '/server/Squirix.Server.Host.dll', 'run', '--tls', '--settings', '/cluster.json',
             '--persist', '--data-dir', '/data')
     } else {
         $command += @('--entrypoint', '/usr/local/bin/etcd', $etcd, "--name=$hostName", '--data-dir=/data/state',

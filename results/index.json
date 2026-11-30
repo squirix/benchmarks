@@ -2,6 +2,88 @@
   "schemaVersion": 1,
   "cache": [
     {
+      "version": "v0.2.0",
+      "date": "2026-11-30",
+      "series": "Single-node 95/5 · Docker Desktop loopback · scheduler-checked",
+      "setup": "Shared Docker Desktop VM · loopback TLS · 4 server vCPUs · 95% GET / 5% SET · 256-byte JSON values",
+      "referenceLoad": 5000,
+      "report": "runs/single-node-v0.2.0-2026-11-30/",
+      "systems": [
+        {
+          "name": "Squirix",
+          "version": "0.2.0",
+          "points": [
+            {
+              "offered": 2000,
+              "p99": 0.309482
+            },
+            {
+              "offered": 5000,
+              "p99": 0.312827
+            },
+            {
+              "offered": 8000,
+              "p99": 0.301411
+            }
+          ]
+        },
+        {
+          "name": "Garnet",
+          "version": "2.2.13",
+          "points": [
+            {
+              "offered": 2000,
+              "p99": 0.311179
+            },
+            {
+              "offered": 5000,
+              "p99": 0.303209
+            },
+            {
+              "offered": 8000,
+              "p99": 0.295925
+            }
+          ]
+        },
+        {
+          "name": "Valkey",
+          "version": "9.2.0",
+          "points": [
+            {
+              "offered": 2000,
+              "p99": 0.283066
+            },
+            {
+              "offered": 5000,
+              "p99": 0.242199
+            },
+            {
+              "offered": 8000,
+              "p99": 0.228392
+            }
+          ]
+        },
+        {
+          "name": "Redis",
+          "version": "8.10.3",
+          "points": [
+            {
+              "offered": 2000,
+              "p99": 0.303322
+            },
+            {
+              "offered": 5000,
+              "p99": 0.226315
+            },
+            {
+              "offered": 8000,
+              "p99": 0.261105
+            }
+          ]
+        }
+      ]
+    },
+    {
       "version": "v0.2.0-preview.1",
       "date": "2026-11-24",
       "series": "Single-node 95/5 · Docker Desktop loopback · scheduler-checked",
@@ -167,6 +249,98 @@
     }
   ],
   "quorum": [
+    {
+      "version": "v0.2.0",
+      "date": "2026-11-30",
+      "series": "Three-node quorum · Docker Desktop loopback · health-checked",
+      "setup": "Shared Docker Desktop VM · 3 nodes, 4 vCPUs each · persistent volumes · client TLS, peer mTLS · 256-byte JSON values",
+      "referenceLoad": 600,
+      "report": "runs/quorum-v0.2.0-2026-11-30/",
+      "systems": [
+        {
+          "name": "Squirix",
+          "version": "0.2.0",
+          "points": [
+            {
+              "offered": 200,
+              "p99": 9.434793
+            },
+            {
+              "offered": 400,
+              "p99": 10.606082
+            },
+            {
+              "offered": 600,
+              "p99": 12.824398
+            }
+          ]
+        },
+        {
+          "name": "etcd",
+          "version": "3.7.4",
+          "points": [
+            {
+              "offered": 200,
+              "p99": 3.165751
+            },
+            {
+              "offered": 400,
+              "p99": 33.015848
+            },
+            {
+              "offered": 600,
+              "p99": 3.01809
+            }
+          ]
+        }
+      ],
+      "readSystems": [
+        {
+          "name": "Squirix",
+          "version": "0.2.0",
+          "points": [
+            {
+              "offered": 200,
+              "p99": 1.030317
+            },
+            {
+              "offered": 400,
+              "p99": 0.709687
+            },
+            {
+              "offered": 600,
+              "p99": 0.642917
+            },
+            {
+              "offered": 1200,
+              "p99": 0.521567
+            }
+          ]
+        },
+        {
+          "name": "etcd",
+          "version": "3.7.4",
+          "points": [
+            {
+              "offered": 200,
+              "p99": 0.999846
+            },
+            {
+              "offered": 400,
+              "p99": 0.798432
+            },
+            {
+              "offered": 600,
+              "p99": 0.807071
+            },
+            {
+              "offered": 1200,
+              "p99": 0.661103
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "v0.2.0-preview.1",
       "date": "2026-11-24",
