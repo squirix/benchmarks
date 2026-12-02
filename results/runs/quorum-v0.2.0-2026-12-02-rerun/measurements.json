@@ -1,0 +1,2404 @@
+{
+  "environment": {
+    "measuredAt": "2026-12-02T15:03:56.9959553+07:00",
+    "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+    "engine": "Docker Desktop 4.100.1 (247138)",
+    "engineVersion": "29.9.3",
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "guestCpu": 24,
+    "quirks": "Shared Docker Desktop host. Squirix 0.2.0 client and server packages. The quorum runner explicitly enables TLS on the public listener.",
+    "squirixServerPackageSha256": "6847590fd613521fe3425a2bbd01ace84d5c9590ebb176a30de6d54946d787b1",
+    "imageDigests": [
+      "mcr.microsoft.com/dotnet/aspnet@sha256:12b1135f5f8b3c0a214f2a680ff2033dff4f684f445d6c697d9524ceeb303586",
+      "quay.io/coreos/etcd@sha256:641c8cb2492aedf4c693b20029a56f325f9b18754bb7dc9f6eac22c99786228c"
+    ],
+    "dotnetRuntime": "10.0.15",
+    "serverMemoryGiB": 4,
+    "clientMemoryGiB": 3,
+    "clientCpuSet": "16-23",
+    "serverCpuSets": [
+      "0-3",
+      "4-7",
+      "8-11"
+    ],
+    "clientSessions": 48,
+    "keys": 1024,
+    "jsonValueBytes": 256,
+    "squirixTagCommit": "02ceba07182faaa815dfba652e30f57bd0528cb3"
+  },
+  "systems": {
+    "Squirix": "0.2.0",
+    "etcd": "3.7.4"
+  },
+  "testedRates": [
+    200,
+    400,
+    600,
+    1200
+  ],
+  "secondsPerPoint": 5,
+  "trials": [
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 1.629092,
+          "P95Ms": 19.428766,
+          "P99Ms": 29.544379
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000263,
+          "P95Ms": 0.000743,
+          "P99Ms": 0.021074
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 1.572597,
+          "P95Ms": 19.384775,
+          "P99Ms": 29.493175
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 1.561675,
+          "P95Ms": 27.589179,
+          "P99Ms": 37.65155
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000248,
+          "P95Ms": 0.000461,
+          "P99Ms": 0.005979
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 1.511279,
+          "P95Ms": 27.548416,
+          "P99Ms": 37.60311
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 1.357383,
+          "P95Ms": 30.558006,
+          "P99Ms": 37.800259
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000244,
+          "P95Ms": 0.000462,
+          "P99Ms": 0.009657
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 1.321547,
+          "P95Ms": 30.520076,
+          "P99Ms": 37.762405
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5959,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 2.47144,
+          "P95Ms": 39.955289,
+          "P99Ms": 47.333911
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000251,
+          "P95Ms": 0.000637,
+          "P99Ms": 0.016473
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 2.427893,
+          "P95Ms": 39.04273,
+          "P99Ms": 46.48911
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.900995,
+          "P95Ms": 1.255123,
+          "P99Ms": 1.489839
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.844909,
+          "P95Ms": 1.178125,
+          "P99Ms": 1.410014
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000231,
+          "P95Ms": 0.000463,
+          "P99Ms": 0.004564
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.568942,
+          "P95Ms": 0.840655,
+          "P99Ms": 1.112949
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.535079,
+          "P95Ms": 0.796698,
+          "P99Ms": 1.030043
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.00024,
+          "P95Ms": 0.000453,
+          "P99Ms": 0.006153
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.548141,
+          "P95Ms": 0.787303,
+          "P99Ms": 1.011333
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.515011,
+          "P95Ms": 0.741557,
+          "P99Ms": 0.959266
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000244,
+          "P95Ms": 0.000476,
+          "P99Ms": 0.048977
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.489018,
+          "P95Ms": 0.647338,
+          "P99Ms": 0.875106
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.460309,
+          "P95Ms": 0.606241,
+          "P99Ms": 0.820026
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000241,
+          "P95Ms": 0.000464,
+          "P99Ms": 0.009362
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 1.315625,
+          "P95Ms": 2.600233,
+          "P99Ms": 18.290759
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000241,
+          "P95Ms": 0.000468,
+          "P99Ms": 0.06969
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 1.264186,
+          "P95Ms": 2.487796,
+          "P99Ms": 18.191944
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 1.267861,
+          "P95Ms": 2.528718,
+          "P99Ms": 26.716925
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000244,
+          "P95Ms": 0.000474,
+          "P99Ms": 0.020221
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 1.225907,
+          "P95Ms": 2.47891,
+          "P99Ms": 26.689405
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 1.210581,
+          "P95Ms": 1.903737,
+          "P99Ms": 3.262342
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000249,
+          "P95Ms": 0.000489,
+          "P99Ms": 0.007442
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 1.175922,
+          "P95Ms": 1.855344,
+          "P99Ms": 3.227664
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5998,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 1.613881,
+          "P95Ms": 3.524346,
+          "P99Ms": 35.419727
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000248,
+          "P95Ms": 0.000501,
+          "P99Ms": 0.022706
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 1.585555,
+          "P95Ms": 3.493693,
+          "P99Ms": 35.383143
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.673672,
+          "P95Ms": 1.161168,
+          "P99Ms": 1.591486
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.615008,
+          "P95Ms": 1.08226,
+          "P99Ms": 1.48508
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000256,
+          "P95Ms": 0.000461,
+          "P99Ms": 0.001713
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.611535,
+          "P95Ms": 1.027995,
+          "P99Ms": 1.467764
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.569611,
+          "P95Ms": 0.966797,
+          "P99Ms": 1.362369
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.00024,
+          "P95Ms": 0.000465,
+          "P99Ms": 0.00945
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.543404,
+          "P95Ms": 0.806519,
+          "P99Ms": 1.195174
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.505304,
+          "P95Ms": 0.75517,
+          "P99Ms": 1.134409
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000238,
+          "P95Ms": 0.00046,
+          "P99Ms": 0.004401
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.502334,
+          "P95Ms": 0.698974,
+          "P99Ms": 0.97649
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.472481,
+          "P95Ms": 0.657414,
+          "P99Ms": 0.909581
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000249,
+          "P95Ms": 0.00064,
+          "P99Ms": 0.014081
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 1.478793,
+          "P95Ms": 3.006623,
+          "P99Ms": 18.577591
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000227,
+          "P95Ms": 0.000457,
+          "P99Ms": 0.00077
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 1.424903,
+          "P95Ms": 2.938932,
+          "P99Ms": 18.542576
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 1.266264,
+          "P95Ms": 3.029439,
+          "P99Ms": 11.684359
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000257,
+          "P95Ms": 0.009409,
+          "P99Ms": 0.035962
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 1.225625,
+          "P95Ms": 2.927197,
+          "P99Ms": 11.647965
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 1.199923,
+          "P95Ms": 3.368621,
+          "P99Ms": 12.283857
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000247,
+          "P95Ms": 0.000492,
+          "P99Ms": 0.008933
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 1.16729,
+          "P95Ms": 3.324193,
+          "P99Ms": 12.241939
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5999,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 1.689622,
+          "P95Ms": 3.720683,
+          "P99Ms": 25.300082
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.00024,
+          "P95Ms": 0.000467,
+          "P99Ms": 0.008972
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 1.659693,
+          "P95Ms": 3.695213,
+          "P99Ms": 16.034431
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.730917,
+          "P95Ms": 1.204158,
+          "P99Ms": 1.476555
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.665933,
+          "P95Ms": 1.110021,
+          "P99Ms": 1.352794
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000248,
+          "P95Ms": 0.000467,
+          "P99Ms": 0.028735
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.633422,
+          "P95Ms": 1.01985,
+          "P99Ms": 1.44156
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.584844,
+          "P95Ms": 0.94954,
+          "P99Ms": 1.295122
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000252,
+          "P95Ms": 0.000704,
+          "P99Ms": 0.016531
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.555959,
+          "P95Ms": 0.821435,
+          "P99Ms": 1.137402
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.511373,
+          "P95Ms": 0.758139,
+          "P99Ms": 1.073394
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000254,
+          "P95Ms": 0.000684,
+          "P99Ms": 0.121658
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "etcd",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.494002,
+          "P95Ms": 0.675909,
+          "P99Ms": 0.974641
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.462405,
+          "P95Ms": 0.634011,
+          "P99Ms": 0.854409
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000252,
+          "P95Ms": 0.000637,
+          "P99Ms": 0.022119
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 3.414099,
+          "P95Ms": 4.290057,
+          "P99Ms": 5.177019
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000176,
+          "P95Ms": 0.000339,
+          "P99Ms": 0.000356
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 3.373229,
+          "P95Ms": 4.257205,
+          "P99Ms": 5.114365
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1999,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 4.651859,
+          "P95Ms": 6.655056,
+          "P99Ms": 7.947806
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000229,
+          "P95Ms": 0.000451,
+          "P99Ms": 0.000527
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 4.618513,
+          "P95Ms": 6.619659,
+          "P99Ms": 7.917677
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2987,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 6.012678,
+          "P95Ms": 36.350754,
+          "P99Ms": 46.058436
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000243,
+          "P95Ms": 0.000457,
+          "P99Ms": 0.009082
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 5.984927,
+          "P95Ms": 36.308829,
+          "P99Ms": 46.022288
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5995,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 4.99877,
+          "P95Ms": 7.102429,
+          "P99Ms": 9.272225
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000251,
+          "P95Ms": 0.000471,
+          "P99Ms": 0.030175
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 4.971771,
+          "P95Ms": 7.075015,
+          "P99Ms": 9.235157
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.608449,
+          "P95Ms": 0.917656,
+          "P99Ms": 1.153914
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.558534,
+          "P95Ms": 0.84288,
+          "P99Ms": 1.051313
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000238,
+          "P95Ms": 0.000464,
+          "P99Ms": 0.005224
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.534521,
+          "P95Ms": 0.787818,
+          "P99Ms": 0.959967
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.493399,
+          "P95Ms": 0.728481,
+          "P99Ms": 0.882381
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000247,
+          "P95Ms": 0.000466,
+          "P99Ms": 0.010354
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.470903,
+          "P95Ms": 0.621413,
+          "P99Ms": 0.726137
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.436051,
+          "P95Ms": 0.57312,
+          "P99Ms": 0.675989
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000238,
+          "P95Ms": 0.000457,
+          "P99Ms": 0.008259
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.413823,
+          "P95Ms": 0.526491,
+          "P99Ms": 0.589525
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.385135,
+          "P95Ms": 0.490283,
+          "P99Ms": 0.548672
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000241,
+          "P95Ms": 0.000458,
+          "P99Ms": 0.007101
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 999,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 4.633667,
+          "P95Ms": 40.591593,
+          "P99Ms": 45.558837
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000244,
+          "P95Ms": 0.000455,
+          "P99Ms": 0.00076
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 4.575717,
+          "P95Ms": 40.547396,
+          "P99Ms": 45.522835
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1998,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 22.89436,
+          "P95Ms": 40.819448,
+          "P99Ms": 45.18024
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000256,
+          "P95Ms": 0.000468,
+          "P99Ms": 0.016994
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 22.865056,
+          "P95Ms": 40.793039,
+          "P99Ms": 45.157304
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2986,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 7.864631,
+          "P95Ms": 42.031929,
+          "P99Ms": 47.546583
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000247,
+          "P95Ms": 0.000458,
+          "P99Ms": 0.041717
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 7.794369,
+          "P95Ms": 42.001985,
+          "P99Ms": 47.523841
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5992,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 8.83426,
+          "P95Ms": 199.910908,
+          "P99Ms": 219.806229
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000253,
+          "P95Ms": 0.000469,
+          "P99Ms": 0.038196
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 8.692429,
+          "P95Ms": 59.647359,
+          "P99Ms": 71.345808
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.476383,
+          "P95Ms": 0.60279,
+          "P99Ms": 0.756547
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.436139,
+          "P95Ms": 0.546566,
+          "P99Ms": 0.683326
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000231,
+          "P95Ms": 0.000449,
+          "P99Ms": 0.001283
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.464987,
+          "P95Ms": 0.652139,
+          "P99Ms": 0.795885
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.427599,
+          "P95Ms": 0.609199,
+          "P99Ms": 0.740349
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.00025,
+          "P95Ms": 0.000456,
+          "P99Ms": 0.00426
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.395475,
+          "P95Ms": 0.508824,
+          "P99Ms": 0.601552
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.363398,
+          "P95Ms": 0.472014,
+          "P99Ms": 0.565085
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000237,
+          "P95Ms": 0.000449,
+          "P99Ms": 0.000468
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.352239,
+          "P95Ms": 0.527337,
+          "P99Ms": 0.718979
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.324519,
+          "P95Ms": 0.484042,
+          "P99Ms": 0.649231
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000255,
+          "P95Ms": 0.000859,
+          "P99Ms": 0.022581
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 1000,
+          "P50Ms": 3.951176,
+          "P95Ms": 6.883979,
+          "P99Ms": 10.536767
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000235,
+          "P95Ms": 0.000458,
+          "P99Ms": 0.016299
+        },
+        "WriteService": {
+          "Count": 1000,
+          "P50Ms": 3.912312,
+          "P95Ms": 6.819947,
+          "P99Ms": 10.488956
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1998,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 2000,
+          "P50Ms": 5.837475,
+          "P95Ms": 9.209167,
+          "P99Ms": 11.147834
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.00025,
+          "P95Ms": 0.000556,
+          "P99Ms": 0.008069
+        },
+        "WriteService": {
+          "Count": 2000,
+          "P50Ms": 5.798888,
+          "P95Ms": 9.179574,
+          "P99Ms": 11.032241
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2998,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 3000,
+          "P50Ms": 5.751189,
+          "P95Ms": 8.950311,
+          "P99Ms": 10.671507
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000256,
+          "P95Ms": 0.000677,
+          "P99Ms": 0.013426
+        },
+        "WriteService": {
+          "Count": 3000,
+          "P50Ms": 5.708497,
+          "P95Ms": 8.894841,
+          "P99Ms": 10.596189
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "write",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 5993,
+        "Read": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "Write": {
+          "Count": 6000,
+          "P50Ms": 5.808558,
+          "P95Ms": 8.991867,
+          "P99Ms": 10.726589
+        },
+        "ReadService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000255,
+          "P95Ms": 0.000681,
+          "P99Ms": 0.014295
+        },
+        "WriteService": {
+          "Count": 6000,
+          "P50Ms": 5.775766,
+          "P95Ms": 8.959771,
+          "P99Ms": 10.700456
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 200,
+        "Seconds": 5,
+        "Offered": 1000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 1000,
+        "Read": {
+          "Count": 1000,
+          "P50Ms": 0.662501,
+          "P95Ms": 0.966368,
+          "P99Ms": 1.123495
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 1000,
+          "P50Ms": 0.605214,
+          "P95Ms": 0.878622,
+          "P99Ms": 1.031334
+        },
+        "SchedulerLag": {
+          "Count": 1000,
+          "P50Ms": 0.000258,
+          "P95Ms": 0.000638,
+          "P99Ms": 0.010188
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 400,
+        "Seconds": 5,
+        "Offered": 2000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 2000,
+        "Read": {
+          "Count": 2000,
+          "P50Ms": 0.489886,
+          "P95Ms": 0.711,
+          "P99Ms": 0.876967
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 2000,
+          "P50Ms": 0.443491,
+          "P95Ms": 0.638234,
+          "P99Ms": 0.804542
+        },
+        "SchedulerLag": {
+          "Count": 2000,
+          "P50Ms": 0.000246,
+          "P95Ms": 0.000464,
+          "P99Ms": 0.009847
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 600,
+        "Seconds": 5,
+        "Offered": 3000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 3000,
+        "Read": {
+          "Count": 3000,
+          "P50Ms": 0.44659,
+          "P95Ms": 0.724891,
+          "P99Ms": 0.921861
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 3000,
+          "P50Ms": 0.408567,
+          "P95Ms": 0.663333,
+          "P99Ms": 0.856527
+        },
+        "SchedulerLag": {
+          "Count": 3000,
+          "P50Ms": 0.000249,
+          "P95Ms": 0.000468,
+          "P99Ms": 0.039688
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Workload": "read",
+      "Result": {
+        "OfferedOpsPerSecond": 1200,
+        "Seconds": 5,
+        "Offered": 6000,
+        "Dropped": 0,
+        "CompletedWithinWindow": 6000,
+        "Read": {
+          "Count": 6000,
+          "P50Ms": 0.397988,
+          "P95Ms": 0.560475,
+          "P99Ms": 0.704069
+        },
+        "Write": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        },
+        "ReadService": {
+          "Count": 6000,
+          "P50Ms": 0.368626,
+          "P95Ms": 0.515426,
+          "P99Ms": 0.6504
+        },
+        "SchedulerLag": {
+          "Count": 6000,
+          "P50Ms": 0.000242,
+          "P95Ms": 0.000463,
+          "P99Ms": 0.003603
+        },
+        "WriteService": {
+          "Count": 0,
+          "P50Ms": 0,
+          "P95Ms": 0,
+          "P99Ms": 0
+        }
+      }
+    }
+  ],
+  "clusterHealth": [
+    {
+      "Nodes": [
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "f1ae81f13ac225f6",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "aa9739609b9b024f",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "8a26eba14d176c0f",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "before",
+      "Repetition": 1,
+      "System": "etcd"
+    },
+    {
+      "Nodes": [
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "f1ae81f13ac225f6",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "aa9739609b9b024f",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "f1ae81f13ac225f6",
+          "Id": "8a26eba14d176c0f",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "after",
+      "Repetition": 1,
+      "System": "etcd"
+    },
+    {
+      "Nodes": [
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "cfa348c143b9099c",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "d2cd58e527af1177",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "739d2bacf405e0cf",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "before",
+      "Repetition": 2,
+      "System": "etcd"
+    },
+    {
+      "Nodes": [
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "cfa348c143b9099c",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "d2cd58e527af1177",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 2,
+          "Leader": "cfa348c143b9099c",
+          "Id": "739d2bacf405e0cf",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "after",
+      "Repetition": 2,
+      "System": "etcd"
+    },
+    {
+      "Nodes": [
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "ecba347bb52b9247",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "f55e21d9c2b4c1b2",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "73454ea719086ded",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "before",
+      "Repetition": 3,
+      "System": "etcd"
+    },
+    {
+      "Nodes": [
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "ecba347bb52b9247",
+          "Endpoint": "https://node-a:2379"
+        },
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "f55e21d9c2b4c1b2",
+          "Endpoint": "https://node-b:2379"
+        },
+        {
+          "Term": 3,
+          "Leader": "ecba347bb52b9247",
+          "Id": "73454ea719086ded",
+          "Endpoint": "https://node-c:2379"
+        }
+      ],
+      "Phase": "after",
+      "Repetition": 3,
+      "System": "etcd"
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Phase": "before",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 1,
+      "Phase": "after",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Phase": "before",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 2,
+      "Phase": "after",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Phase": "before",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    },
+    {
+      "System": "Squirix",
+      "Repetition": 3,
+      "Phase": "after",
+      "Nodes": [
+        {
+          "NodeId": "A",
+          "Copies": [
+            {
+              "NodeId": "B",
+              "State": "ready",
+              "LagEntries": 0
+            },
+            {
+              "NodeId": "C",
+              "State": "ready",
+              "LagEntries": 0
+            }
+          ]
+        },
+        {
+          "NodeId": "B",
+          "Copies": []
+        },
+        {
+          "NodeId": "C",
+          "Copies": []
+        }
+      ]
+    }
+  ],
+  "acceptedChartRates": {
+    "write": [
+      200,
+      400,
+      600,
+      1200
+    ],
+    "read": [
+      200,
+      400,
+      600,
+      1200
+    ]
+  }
+}
